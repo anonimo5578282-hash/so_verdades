@@ -1,0 +1,39 @@
+button {
+    background: #111;
+    color: #00ff66;
+    border: 1px solid #00ff66;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00ff66;
+    color: black;
+}
+
+mark {
+    background: #00ff66;
+    color: black;
+}
+
+h1 {
+    color: #00ff66;
+    text-align: center;
+}
+
+body {
+  background-color: black;
+}
+
+p {
+    color: #00ff66;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+hr {
+    border: 1px solid #00ff66;
+    margin: 20px 0;
+}
+
